@@ -1,12 +1,12 @@
 ﻿nome;categoria;armazenamento;preco;precoAntigo;selo;vitrine;cor;descricao;imagem
-iPhone 15;smartphones;128 GB;4299,00;4799,00;Mais vendido;;#F2C6D6;"Tela Super Retina XDR de 6,1"", câmera de 48 MP e conector USB-C.";
-Samsung Galaxy S24 FE;smartphones;256 GB;3199,00;3599,00;Oferta;;#BFD3F5;"Galaxy AI, tela de 6,7"" 120 Hz e câmera tripla de 50 MP.";
-Xiaomi Redmi Note 14 Pro;smartphones;256 GB · 8 GB RAM;2099,00;;Lançamento;sim;#D8CCFF;Câmera de 200 MP, tela AMOLED de 120 Hz e carregamento turbo.;fotos/celular-frente-verso.webp
-Motorola Moto G85 5G;smartphones;256 GB · 8 GB RAM;1499,00;;Custo-benefício;;#D8CCFF;Tela pOLED curva, som Dolby Atmos e bateria para o dia todo.;fotos/celular-verso.webp
-Samsung Galaxy A56 5G;smartphones;128 GB;2299,00;;;;#E6E3EE;"Tela Super AMOLED de 6,7"", 6 anos de atualizações e IP67.";
-AirPods Pro (2ª geração);fones;Estojo USB-C;1799,00;2099,00;Oferta;;#E9E7F2;Cancelamento ativo de ruído, áudio espacial e modo ambiente.;
-Headset Bluetooth com Microfone;fones;Bluetooth 5.3;249,00;329,00;-24%;;#E6E3EE;Almofadas macias, microfone removível e até 40 horas de bateria. Ideal para jogos e chamadas.;fotos/headset.webp
-Samsung Galaxy Watch7 40mm;smartwatches;Bluetooth;1599,00;;;;#D8CCFF;Monitor de sono, frequência cardíaca e mais de 100 exercícios.;
-Carregador Turbo 25W USB-C;carregadores;Com cabo 1 m;129,00;169,00;-24%;;#C9F0DA;Carregamento rápido compatível com Samsung, Motorola e Xiaomi.;fotos/carregador.webp
-Kit Capinha MagSafe + Película 3D;capinhas;Para iPhone 15;89,00;129,00;-30%;;#F2C6D6;Capinha transparente antiamarelamento e película de vidro aplicada na loja.;
-Geladeira French Door Inox 470 L;eletro;Frost Free · 127 V;6499,00;7299,00;Oferta;;#E6E3EE;Três portas, gaveta freezer, iluminação em LED e acabamento em inox escovado.;fotos/geladeira.webp
+iPhone 15;smartphones;128 GB;4299,00;4799,00;Mais vendido;;#E8F5D4;"Tela Super Retina XDR de 6,1"", câmera de 48 MP e conector USB-C.";
+Samsung Galaxy S24 FE;smartphones;256 GB;3199,00;3599,00;Oferta;;#BFE3DC;"Galaxy AI, tela de 6,7"" 120 Hz e câmera tripla de 50 MP.";
+Xiaomi Redmi Note 14 Pro;smartphones;256 GB · 8 GB RAM;2099,00;;Lançamento;sim;#CFEAA8;Câmera de 200 MP, tela AMOLED de 120 Hz e carregamento turbo.;fotos/celular-frente-verso.webp
+Motorola Moto G85 5G;smartphones;256 GB · 8 GB RAM;1499,00;;Custo-benefício;;#CFEAA8;Tela pOLED curva, som Dolby Atmos e bateria para o dia todo.;fotos/celular-verso.webp
+Samsung Galaxy A56 5G;smartphones;128 GB;2299,00;;;;#E4E8E1;"Tela Super AMOLED de 6,7"", 6 anos de atualizações e IP67.";
+AirPods Pro (2ª geração);fones;Estojo USB-C;1799,00;2099,00;Oferta;;#E4E8E1;Cancelamento ativo de ruído, áudio espacial e modo ambiente.;
+Headset Bluetooth com Microfone;fones;Bluetooth 5.3;249,00;329,00;-24%;;#E4E8E1;Almofadas macias, microfone removível e até 40 horas de bateria. Ideal para jogos e chamadas.;fotos/headset.webp
+Samsung Galaxy Watch7 40mm;smartwatches;Bluetooth;1599,00;;;;#CFEAA8;Monitor de sono, frequência cardíaca e mais de 100 exercícios.;
+Carregador Turbo 25W USB-C;carregadores;Com cabo 1 m;129,00;169,00;-24%;;#CFEAA8;Carregamento rápido compatível com Samsung, Motorola e Xiaomi.;fotos/carregador.webp
+Kit Capinha MagSafe + Película 3D;capinhas;Para iPhone 15;89,00;129,00;-30%;;#E8F5D4;Capinha transparente antiamarelamento e película de vidro aplicada na loja.;
+Geladeira French Door Inox 470 L;eletro;Frost Free · 127 V;6499,00;7299,00;Oferta;;#E4E8E1;Três portas, gaveta freezer, iluminação em LED e acabamento em inox escovado.;fotos/geladeira.webp

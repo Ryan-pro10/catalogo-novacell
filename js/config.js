@@ -5,14 +5,14 @@
 "use strict";
 
 const CONFIG = {
-  nome: "NovaCell",
-  cidade: "Maringá",
-  whatsapp: "5544998305387",            // DDI + DDD + número, só dígitos
-  telefone: "(44) 99830-5387",          // como aparece na tela
-  instagram: "@novacell",               // usuário do Instagram (com @)
-  facebook: "https://facebook.com/novacell",
-  endereco: "Av. Brasil, 1234 – Centro, Maringá – PR",
-  horario: "Seg a sex: 9h às 18h\nSábado: 9h às 13h",
+  nome: "Eletrotelli",
+  cidade: "Maringá",                    // TROCAR pela cidade real da loja
+  whatsapp: "5544991577941",            // DDI + DDD + número, só dígitos
+  telefone: "(44) 99157-7941",          // como aparece na tela
+  instagram: "@eletrotelli",            // usuário do Instagram (com @)
+  facebook: "",                         // link da página; vazio esconde o ícone
+  endereco: "Av. Brasil, 1234 – Centro, Maringá – PR",   // TROCAR pelo endereço real
+  horario: "Segunda a sábado",          // TROCAR/completar com o horário real
   mapsUrl: "https://www.google.com/maps/search/?api=1&query=Av.+Brasil+1234+Maringá+PR",
   cnpj: "CNPJ 00.000.000/0001-00",
   parcelas: 12,                          // número de parcelas exibido nos cards

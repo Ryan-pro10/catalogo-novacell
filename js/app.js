@@ -12,7 +12,8 @@ function aplicarConfig() {
   $$("[data-wa]").forEach((el) => { el.href = linkWhats(el.dataset.waMsg || CONFIG.mensagemPadrao); });
   $$("[data-maps]").forEach((el) => { el.href = CONFIG.mapsUrl; });
   $$("[data-instagram]").forEach((el) => { el.href = `https://instagram.com/${CONFIG.instagram.replace("@", "")}`; });
-  $$("[data-facebook]").forEach((el) => { el.href = CONFIG.facebook; });
+  // Sem link do Facebook no CONFIG, o ícone some
+  $$("[data-facebook]").forEach((el) => { if (CONFIG.facebook) el.href = CONFIG.facebook; else el.remove(); });
   $("#year").textContent = new Date().getFullYear();
 }
 
@@ -29,8 +30,8 @@ function renderVitrine() {
       <div>
         <div class="showcase-name">${escapar(p.nome)}</div>
         ${p.armazenamento ? `<div class="showcase-spec">${escapar(p.armazenamento)}</div>` : ""}
-        <div class="showcase-price">${formatarReal(p.preco)}</div>
-        <div class="showcase-inst">ou ${CONFIG.parcelas}x de ${formatarReal(p.preco / CONFIG.parcelas)}</div>
+        <div class="showcase-price"><span class="x">${CONFIG.parcelas}x<br>de</span><span class="v">${formatarReal(p.preco / CONFIG.parcelas)}</span></div>
+        <div class="showcase-inst">ou <b>${formatarReal(p.preco)}</b> à vista</div>
       </div>
       <a class="btn btn-wa" href="${linkWhats(msgProduto(p))}" target="_blank" rel="noopener"><svg><use href="#ic-wa"/></svg>Quero esse</a>
     </div>
@@ -78,7 +79,7 @@ function renderProdutos() {
     const desconto = p.precoAntigo && p.precoAntigo > p.preco;
     return `
       <article class="card" style="--i:${i}">
-        <div class="card-media" style="background:linear-gradient(160deg, ${p.cor || "#F0ECFF"}55, #fff 75%)">
+        <div class="card-media">
           ${p.selo ? `<span class="badge ${desconto ? "sale" : ""}">${escapar(p.selo)}</span>` : ""}
           ${midia(p)}
         </div>

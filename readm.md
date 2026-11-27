@@ -1,6 +1,6 @@
-# Catálogo NovaCell (demonstração)
+# Catálogo Eletrotelli
 
-Catálogo online de uma loja de celulares, acessórios e eletrodomésticos. É uma demonstração para cliente, então precisa parecer profissional e pronta para uso.
+Catálogo online da Eletrotelli ([@eletrotelli](https://instagram.com/eletrotelli)): celulares e acessórios, eletrodomésticos e eletrônicos. Aberto de segunda a sábado. É uma demonstração para cliente, então precisa parecer profissional e pronta para uso.
 
 Objetivo: transformar seguidores do Instagram e clientes da loja física em contatos de WhatsApp. Não há carrinho nem pagamento: toda ação abre `wa.me` com mensagem pronta.
 
@@ -10,15 +10,7 @@ Objetivo: transformar seguidores do Instagram e clientes da loja física em cont
 - `css/estilos.css`: todo o visual, escrito mobile-first (regras base = celular; `@media (min-width: 400/600/860/1024px)` ampliam). Efeitos de hover ficam dentro de `@media (hover: hover)`.
 - `js/`: scripts clássicos com `defer`, carregados nesta ordem (compartilham variáveis globais):
   1. `config.js`: `CONFIG`, `CATEGORIAS`, `ARQUIVO_PRODUTOS`, `PRODUTOS`
-  2. `utilitarios.js`: `# Catálogo NovaCell (demonstração)
-
-Catálogo online de uma loja de celulares, acessórios e eletrodomésticos. É uma demonstração para cliente, então precisa parecer profissional e pronta para uso.
-
-Objetivo: transformar seguidores do Instagram e clientes da loja física em contatos de WhatsApp. Não há carrinho nem pagamento: toda ação abre `wa.me` com mensagem pronta.
-
-## Arquivo
-
-, `$`, `formatarReal`, `normalizar`, `linkWhats`, `msgProduto`, `escapar`
+  2. `utilitarios.js`: `$`, `$$`, `formatarReal`, `normalizar`, `linkWhats`, `msgProduto`, `escapar`
   3. `ilustracoes.js`: `ilustracao()` e `midia()`
   4. `produtos.js`: `lerCSV()`, `lerPreco()`, `montarProdutos()`, `carregarProdutos()`, `mostrarErroProdutos()`
   5. `app.js`: renderização, eventos, animação e inicialização
@@ -30,7 +22,7 @@ O CSV é lido com `fetch`, então o site precisa ser servido por HTTP (hospedage
 ## Estrutura do JavaScript (pasta `js/`)
 
 - Fotos dos produtos ficam em `fotos/` (WebP) e são referenciadas pelo caminho no campo `imagem` (ex.: `"fotos/headset.webp"`); a pasta precisa ir junto com o HTML
-- `CONFIG`: nome da loja, cidade, WhatsApp (`5544998305387`), telefone exibido, Instagram, endereço, horário, link do Maps, CNPJ, número de parcelas, mensagem padrão
+- `CONFIG`: nome da loja, cidade, WhatsApp (`5544991577941`), telefone exibido, Instagram, endereço, horário, link do Maps, CNPJ, número de parcelas, mensagem padrão
 - `CATEGORIAS`: `smartphones`, `fones`, `smartwatches`, `carregadores`, `capinhas`, `eletro`
 - `PRODUTOS`: começa vazio e é preenchido por `carregarProdutos()` a partir do `produtos.csv`. Colunas: `nome`, `categoria`, `armazenamento`, `preco`, `precoAntigo` (opcional), `selo` (opcional), `vitrine` (`sim` = destaque do hero), `cor` (tom da ilustração), `descricao`, `imagem`
 - `lerCSV()` / `lerPreco()` / `montarProdutos()`: aceitam `;` ou `,`, CSV salvo pelo Excel em Windows-1252, cabeçalho com acento e preço como `R$ 4.299,90`. Linhas com categoria ou preço inválidos são puladas com aviso no console
@@ -43,8 +35,10 @@ As meta tags de SEO e Open Graph ficam fixas no `<head>` e precisam ser editadas
 ## Regras de design
 
 - Mobile-first (a maioria vem do Instagram pelo celular). Testar em 360px e 390px: nada pode passar da largura da tela (senão o celular afasta o zoom da página toda), campos de texto com fonte de 16px ou mais (evita zoom do iPhone) e áreas de toque com pelo menos 44px
-- Cor principal `#6D4AFF`, fundo claro, cantos arredondados
-- Fontes: Poppins (títulos) e Inter (texto)
+- Identidade da loja (igual ao Instagram): fundo preto `#0A0B0A`, verde da logo `#8CC63F` (neon `#A6E04E` nos brilhos) e branco. Textos em cima do verde ficam pretos
+- Detalhes das artes da loja: parede de tijolos discreta, brilho verde-azulado atrás dos produtos, setas `>>>>` e títulos em caixa alta
+- Logo em SVG no sprite do `index.html` (`#logo-e` = "E" de carregador, `#logo-cable` = cabo) + texto "letrotelli" em verde
+- Fontes: Montserrat (títulos, pesos 700–900) e Inter (texto)
 - Respeitar `prefers-reduced-motion` e manter foco visível no teclado
 
 ## Regras de código
